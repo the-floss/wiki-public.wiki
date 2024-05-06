@@ -77,3 +77,50 @@ Plex asks you to list your streaming services. This is optional. You can just �
 If you followed along up to here, your Plex home page should look like so, with only “**Home**” “**Movies**” and “**TV Shows**” as your sources. To see the hidden sources that you unchecked, choose “**More >**” to see these.
 
 ![image](https://github.com/the-floss/wiki-public/assets/70750551/749dec9d-7d8b-4f93-ab1d-aa06739db532)
+
+# Media Quality - AVOID TRANSCODING
+**Transcoding is bad news for me! Please do your best to ensure all your Plex devices have the video quality set as "Maximum" to avoid transcoding.**
+
+Transcoding happens when the media being streamed from my system can't play in a native format for your device. When transcoding happens, it puts a heavy toll on my system. If enough streams are being transcoded at one time, the system performance will decrease and impact all streams happening.
+
+### Steps to change this:
+Click into the settings spanner icon.
+
+![image](https://github.com/the-floss/wiki-public/assets/70750551/b2036f42-e185-494e-ab13-3192a778fd41)
+
+Click on “**Quality**” under “**Plex Web**” on the left hand side, and click “**Show Advanced**” on the resulting page on the upper right hand side.
+
+![image](https://github.com/the-floss/wiki-public/assets/70750551/f9be4ce3-d648-4da0-9754-b7e8f8a4b936)
+
+Change "**Video quality**" under _"Internet Streaming"_ to "**Maximum**". Then click "**Save Changes**".
+
+![image](https://github.com/the-floss/wiki-public/assets/70750551/d3741e9f-b2cf-483f-bb14-f7d5ad0157b0)
+
+This step needs to be performed on every new device you are accessing Plex from.
+
+Use this helpful website that shows you where to find the Video quality setting from a range of documented devices:
+https://mediaclients.wiki/
+
+# Next Steps
+## Download Apps
+If you did the above on your phone, you likely now have the Plex mobile app. Unfortunately, on mobile devices you do have to pay a one-time fee to be able to stream. If you're on desktop, I recommend getting the Windows desktop app from [Media Server Downloads | Plex Media Server for Windows, Mac, Linux, FreeBSD and More](https://www.plex.tv/media-server-downloads/?cat=plex+desktop&plat=windows#plex-app).
+
+Alternatively, you can use a web browser https://app.plex.tv/ and sign in with your credentials.
+**NOTE:** While the web browser works, it is more used for back-end admin purposes. Plex has put more focus to applications such as Android TV and other streaming devices to capture a wider audience.
+
+All downloads here:
+[Media Server Downloads | Plex Media Server for Windows, Mac, Linux, FreeBSD and More](https://www.plex.tv/media-server-downloads/?cat=plex+desktop&plat=windows#plex-app)
+
+# Issues With Content?
+You can find the item on https://request.dogfort.xyz/ and click on the yellow "Report Issue" button on the right hand side.
+
+![image](https://github.com/the-floss/wiki-public/assets/70750551/cb44f8f6-a79a-4674-9da8-96d11e396d5c)
+
+Fill out the pop-up form based on what the issue is with a description of the issue, like so:
+
+![image](https://github.com/the-floss/wiki-public/assets/70750551/ef711c5c-e7cd-4ee0-8de7-178a3b2c43ce)
+
+Note how I added detail that showed why I think it's the file that's the issue? Video stuttering halfway through could be because of network connection, but if it happens at the same point on multiple devices, it's likely the file that's bad.
+
+# Final Remarks
+Enjoy!
