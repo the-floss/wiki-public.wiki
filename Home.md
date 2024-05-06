@@ -1,5 +1,3 @@
-Welcome to the wiki-public wiki!
-
 # Welcome
 If you're reading this, it's because I've shared my Plex library with you! You likely have some questions. I recommend reading through this first.
 
@@ -11,3 +9,71 @@ Yes. I've already checked all the files and ensured they're safe, and there's no
 Everything is in one spot, for one. Also, streaming services often have incomplete series or delayed releases to popular content.
 
 ![image](https://github.com/the-floss/wiki-public/assets/70750551/9ee23aef-d46f-4da4-b396-d83ea9bdc8b0)
+
+# Getting Started
+_This assumes that you're on PC. Steps may be different on a phone._
+
+You should have received an invite with a join code to https://onboard.dogfort.xyz/. Follow the link and follow the instructions provided in that link to get fully set up. At the end of the onboarding you:
+* Will have created a Plex account (if not already done prior).
+* Be added to my Plex system.
+* Be added to the request site https://request.dogfort.xyz/ where you can request any desired new media or missing media. NOTE: You sign into this site with your Plex credentials.
+
+_Don't worry, you're not sharing media with me, and the only way that could happen is if you download and setup your own server. You'd know if you were doing this._
+
+**NOTE:** Upon creating your Plex account, you will need to verify your new account.
+You will also get an email from [noreply@plex.tv](mailto:noreply@plex.tv) with the subject “_You’ve been invited to share some media in Plex_”. If you followed the onboarding process through https://onboard.dogfort.xyz/ then you can ignore this automated email from Plex.
+The email will look like this:
+
+![image](https://github.com/the-floss/wiki-public/assets/70750551/4ae27869-c4bd-43bb-b840-75053c1a83e4)
+
+# Onboarding Process
+Follow the link from https://onboard.dogfort.xyz/ to get to this page. The invite code should auto-populate. Click the “**Join**” button.
+
+![image](https://github.com/the-floss/wiki-public/assets/70750551/b6c91b3b-aa70-41a8-b296-1619cb3ae196)
+
+Click “**Login to Plex**”
+
+![image](https://github.com/the-floss/wiki-public/assets/70750551/54631e90-94cf-4d1b-8b4f-251f91ce8fb3)
+
+Click “**Okay**” to the warning telling you the next part might bring up a warning informational message.
+
+![image](https://github.com/the-floss/wiki-public/assets/70750551/d584011f-d744-4457-9b05-d26883cf3568)
+
+A subsequent window comes up. Click “**Continue with Email**” to create an account for Plex.
+
+**NOTE:** Remember these credentials, these are the credentials you will need to put into Plex for any new devices you want to log in with.
+
+![image](https://github.com/the-floss/wiki-public/assets/70750551/40cda068-928c-406f-aa4d-a1c01d693126)
+
+After clicking "**Continue with Email**", click "**sign up with email**" to make an account.
+
+![image](https://github.com/the-floss/wiki-public/assets/70750551/3980bc4b-8825-4c07-a833-465fe56af109)
+
+Once an account has been created, you can close this window.
+
+![image](https://github.com/the-floss/wiki-public/assets/70750551/66cc3531-2bdd-4617-bc79-6d34c2abeb49)
+
+Follow the quick tutorial walkthrough steps by clicking "**Start Walkthrough**".
+
+![image](https://github.com/the-floss/wiki-public/assets/70750551/cf80bf8f-ce4e-4396-b345-a667ba418e0c)
+
+# Plex Welcome Page
+You're asked what pins you want. You can pin and unpin sources.
+
+_I’d recommend you unpin all except “**Movies**” and “**TV Shows**” – these are mine that I’ve shared with you._
+
+All the other sections apart from “**Watchlist**” are media provided from Plex itself.
+
+Once done, click “**Finish Setup**”.
+
+**NOTE:** You will need to perform the pinned sources section on every new device you log in with.
+
+![image](https://github.com/the-floss/wiki-public/assets/70750551/018ed589-dd3e-4538-993e-6582623b7280)
+
+Plex asks you to list your streaming services. This is optional. You can just “**X**” out.
+
+![image](https://github.com/the-floss/wiki-public/assets/70750551/b47961bf-3a07-41b9-93df-428975ade590)
+
+If you followed along up to here, your Plex home page should look like so, with only “**Home**” “**Movies**” and “**TV Shows**” as your sources. To see the hidden sources that you unchecked, choose “**More >**” to see these.
+
+![image](https://github.com/the-floss/wiki-public/assets/70750551/749dec9d-7d8b-4f93-ab1d-aa06739db532)
