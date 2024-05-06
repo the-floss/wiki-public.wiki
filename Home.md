@@ -5,6 +5,8 @@ If you're reading this, it's because I've shared my Plex library with you! You l
 
 **Please ensure you've followed this section before using Plex: [Media Quality - AVOID TRANSCODING](https://github.com/the-floss/wiki-public/wiki#media-quality---avoid-transcoding)**
 
+Also refer to this website that has pictures of most devices and where to find these settings: https://mediaclients.wiki/
+
 ----
 
 * ### What is Plex?
