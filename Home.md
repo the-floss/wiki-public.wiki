@@ -1,6 +1,12 @@
 # Welcome
 If you're reading this, it's because I've shared my Plex library with you! You likely have some questions. I recommend reading through this first.
 
+----
+
+**Please ensure you've followed this section before using Plex: [Media Quality - AVOID TRANSCODING](https://github.com/the-floss/wiki-public/wiki#media-quality---avoid-transcoding)**
+
+----
+
 * ### What is Plex?
 Plex is a media server that I run on my own system; you connect to my system through Plex's servers. You have access to over 300 movies (with some 4k options available) and over 200 TV shows. All the content you are accessing is coming from my system.
 * ### Is it safe?
