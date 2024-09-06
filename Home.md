@@ -85,9 +85,14 @@ If you followed along up to here, your Plex home page should look like so, with 
 ![image](https://github.com/the-floss/wiki-public/assets/70750551/749dec9d-7d8b-4f93-ab1d-aa06739db532)
 
 # Media Quality - AVOID TRANSCODING
-**It is in your best interest to ensure all your Plex devices have the video quality playback set as "Maximum" to avoid transcoding.**
+**It is in your best interest to ensure all your Plex devices have the video quality playback set as "Maximum" to avoid transcoding. Essentially, overriding and forcing your playback to the best quality.**
 
-Transcoding happens when the media being streamed can't play in a native format for your device. When transcoding happens, your playback is much lesser quality than it could be. If too many streams are being transcoded at a time, the system performance will decrease and impact streaming.
+Transcoding happens when:
+* The media being streamed can't play in a native format for your device. 
+* Your internet connection isn't fast enough.
+* Your Plex client decides it should playback at a lesser quality.
+
+When transcoding happens, your playback is much lesser quality than it could be. If too many streams are being transcoded at a time, the system performance will decrease and impact streaming.
 
 ### Steps to change this:
 Click into the settings spanner icon.
